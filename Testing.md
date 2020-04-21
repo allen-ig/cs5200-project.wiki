@@ -12,7 +12,7 @@ A user sees all the user recommended by the user.
 ### A user related to a domain object.
 A user reviews a movie.
 ### A domain object related to another domain object.
- e.g., add a song to a playlist, an order that contains several products, a recipe that contains several ingredients, etc.?
+Add a crew to a movie.
 ### An admin creates a user
 ### An admin lists all users
 ###  An admin edits/updates a particular user
