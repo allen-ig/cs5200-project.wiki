@@ -1,5 +1,5 @@
 ### Some comments
-As we are not pro for web dev, some of the functionalities might perform weird or not that elegantly on the front end. If you have any issues, we encourage you to test the endpoints through postman. Some changes may not be displayble through the UI (e.g. see the movie updates after manager updates a movie) because data that feeds the detail is from public data. The changes to movie in our own database is not reflected this way, so we encourage you to always check the data in the database. 
+As we are not pro for web dev, some of the functionalities might perform weird or not that elegantly on the front end. If you have any issues, we encourage you to test the endpoints through postman or kindly contact us. Some changes may not be displayble through the UI (e.g. see the movie updates after manager updates a movie) because data that feeds the detail is from public data. The changes to movie in our own database is not reflected this way, so we encourage you to always check the data in the database. 
 
 # Detailed Steps
 ### A user related to another user: 
