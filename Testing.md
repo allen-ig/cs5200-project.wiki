@@ -22,3 +22,5 @@ There is a button to do this in the admin console
 Similar to user creating, instead of `create user` button, click `update user`
 ###  An admin removes a user
 Similar to user creating, instead of `create user` button, click `delete user`
+### Other comment
+As we are not pro for web dev, some of the functionalities might perform weird on the front end. If you have any issues, we encourage you to test the endpoints through postman. 
