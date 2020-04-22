@@ -18,10 +18,10 @@ A user reviews a movie by typing comment message, choosing a emotion and choosin
 ### A domain object related to another domain object.
 A movie can have many actors. From movie's detail page, you can click one of the actors names to go to the actor's detail page. (Some actor may not exist because we used two different public apis. There could be some discrepancy)
 ### An admin creates a user
-After logging in as an admin, click the upper right corner link to go to the admin console. Type in username, password etc. in the corresponding input field then click `create user`
+After logging in as an admin, click the upper right corner link to go to the admin console. Type in username, password etc. in the corresponding input field then click `create user`. Please choose unique usernames. We recommend you to check ids in the DB before do this. 
 ### An admin lists all users
 There is a button to do this in the admin console
 ###  An admin edits/updates a particular user
-Similar to user creating, instead of `create user` button, click `update user`
+Similar to user creating, instead of `create user` button, click `update user`. But make sure you include the right user id and choose a unique username. 
 ###  An admin removes a user
 Similar to user creating, instead of `create user` button, click `delete user`
